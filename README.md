@@ -79,7 +79,7 @@ Statamic.booting(() => {
 
 By default, the Collaboration addon plays sound effects when other users join & leave entries.
 
-If you wish to disable these, you may publish the configuration file (via `php artisan vendor:publish --tag=collaboration`) and set `sound_effects` to `false`.
+If you wish to disable these, you may publish the configuration file (via `php artisan vendor:publish --tag=collaboration-config`) and set `sound_effects` to `false`.
 
 ```php
 // config/collaboration.php
